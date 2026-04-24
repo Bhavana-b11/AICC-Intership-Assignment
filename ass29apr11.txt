@@ -1,0 +1,40 @@
+Five Uses of Face/Object Detection
+
+1.Security & Surveillance
+Detect suspicious activity or unauthorized persons in public spaces.
+
+2.Smartphones & Authentication
+Face unlock systems for secure access to devices.
+
+3.Healthcare Monitoring
+Detect patient movements, falls, or unusual behavior in hospitals.
+
+4.Retail & Marketing
+Track customer footfall, analyze product engagement, or detect age/gender for targeted ads.
+
+5.Autonomous Vehicles
+Detect pedestrians, traffic signs, and other vehicles to ensure safe navigation.
+
+Designed Solution: Smart Classroom Attendance System
+Problem: Manual attendance in classrooms is time‑consuming and error‑prone.
+
+Solution:
+
+Setup: A camera at the classroom entrance.
+
+Process:
+
+Face detection identifies each student entering.
+Face recognition matches against a stored database of enrolled students.
+Attendance is automatically marked in a digital register.
+
+Output:
+
+Real‑time attendance list.
+Alerts if an unknown person enters.
+
+Benefits:
+
+Saves time for teachers.
+Accurate, tamper‑proof attendance records.
+Can integrate with school management systems.

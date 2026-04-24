@@ -1,0 +1,6 @@
+Name,Marks,Subject,Hours_Studied
+Ram,85,Math,5
+Sita,90,Science,6
+John,78,English,4
+Anu,88,Math,5
+Raj,92,Science,7

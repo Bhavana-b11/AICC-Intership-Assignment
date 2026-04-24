@@ -1,0 +1,6 @@
+Name,Age,Marks,City
+Ram,20.0,85.0,Chennai
+Sita,19.0,90.0,Chennai
+John,21.0,,Mumbai
+Anu,20.0,88.0,Delhi
+Raj,,78.0,Mumbai

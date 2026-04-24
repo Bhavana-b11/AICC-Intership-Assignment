@@ -1,0 +1,7 @@
+Email,Label
+Win a free iPhone now,Spam
+Meeting scheduled at 10 AM,Not Spam
+"Limited time offer, buy now",Spam
+Your invoice for last month,Not Spam
+"Congratulations, you won a prize",Spam
+Project deadline reminder,Not Spam

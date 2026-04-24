@@ -1,0 +1,7 @@
+Domain,Problem,Input,Output
+College,Student Performance Prediction,"Past grades, attendance, study hours, participation",Predicted final exam score / pass-fail
+College,Course Recommendation System,"Student interests, past courses, career goals",Suggested courses tailored to student profile
+Healthcare,Disease Risk Prediction,"Patient age, medical history, lifestyle habits, lab results","Probability of developing a disease (e.g., diabetes risk score)"
+Healthcare,Medical Image Classification,"X-rays, MRI scans, CT images","Detection of anomalies (e.g., tumor present / not present)"
+Shopping,Product Recommendation Engine,"Browsing history, purchase history, customer demographics",Personalized product suggestions
+Shopping,Fraud Detection in Transactions,"Transaction amount, location, device used, purchase pattern",Flagged transaction as 'normal' or 'suspicious'

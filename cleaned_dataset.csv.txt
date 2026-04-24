@@ -1,0 +1,6 @@
+Name,Age,Marks,Hobby
+Alice,20.0,85.0,reading
+Bob,20.25,92.0,painting
+Charlie,19.0,88.0,reading
+Diana,22.0,88.0,sports
+Ethan,20.0,55.0,painting
